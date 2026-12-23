@@ -1,0 +1,71 @@
+{
+  "generated_at_utc": "2026-12-22T09:32:35+00:00",
+  "listing_pages": 6,
+  "total_links_discovered_including_duplicates": 264,
+  "unique_video_pages_attempted": 256,
+  "duplicate_video_links_skipped": 8,
+  "videos_with_matching_mp4": 256,
+  "unresolved_videos": 0,
+  "per_listing": [
+    {
+      "category": "home",
+      "listing_url": "https://www.superporn.com/",
+      "discovered": 48,
+      "unique_attempted": 48,
+      "duplicates_skipped": 0,
+      "mp4_found": 48,
+      "no_mp4": 0,
+      "errors": 0
+    },
+    {
+      "category": "indian",
+      "listing_url": "https://www.superporn.com/indian-porn",
+      "discovered": 24,
+      "unique_attempted": 24,
+      "duplicates_skipped": 0,
+      "mp4_found": 24,
+      "no_mp4": 0,
+      "errors": 0
+    },
+    {
+      "category": "indian",
+      "listing_url": "https://www.superporn.com/search?q=indian",
+      "discovered": 56,
+      "unique_attempted": 53,
+      "duplicates_skipped": 3,
+      "mp4_found": 53,
+      "no_mp4": 0,
+      "errors": 0
+    },
+    {
+      "category": "indian",
+      "listing_url": "https://www.superporn.com/search/2?q=indian",
+      "discovered": 56,
+      "unique_attempted": 54,
+      "duplicates_skipped": 2,
+      "mp4_found": 54,
+      "no_mp4": 0,
+      "errors": 0
+    },
+    {
+      "category": "indian",
+      "listing_url": "https://www.superporn.com/search/3?q=indian",
+      "discovered": 56,
+      "unique_attempted": 53,
+      "duplicates_skipped": 3,
+      "mp4_found": 53,
+      "no_mp4": 0,
+      "errors": 0
+    },
+    {
+      "category": "japanese",
+      "listing_url": "https://www.superporn.com/japanese",
+      "discovered": 24,
+      "unique_attempted": 24,
+      "duplicates_skipped": 0,
+      "mp4_found": 24,
+      "no_mp4": 0,
+      "errors": 0
+    }
+  ]
+}

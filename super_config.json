@@ -1,0 +1,37 @@
+{
+  "categories": [
+    {
+      "slug": "home",
+      "urls": [
+        "https://www.superporn.com/"
+      ]
+    },
+    {
+      "slug": "indian",
+      "urls": [
+        "https://www.superporn.com/indian-porn",
+        "https://www.superporn.com/search?q=indian",
+        "https://www.superporn.com/search/2?q=indian",
+        "https://www.superporn.com/search/3?q=indian"
+      ]
+    },
+    {
+      "slug": "japanese",
+      "urls": [
+        "https://www.superporn.com/japanese"
+      ]
+    }
+  ],
+  "output_json": "super_playlist.json",
+  "allowed_media_hosts": [
+    "cdnst.superporn.com"
+  ],
+  "max_videos_per_listing": 0,
+  "scroll_count": 3,
+  "page_wait_seconds": 2,
+  "video_wait_seconds": 12,
+  "page_load_timeout": 25,
+  "script_timeout": 12,
+  "block_ads": true,
+  "headless": true
+}
